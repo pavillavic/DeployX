@@ -8,9 +8,22 @@ Mirror your Android screen in its own window, install APKs and manage files from
 
 [English](#english) · [Español](#español) · [Français · Deutsch · Português · 中文 · 日本語 · Русский](#quick-start) · [1.x manual in eight languages](https://github.com/pavillavic/DeployX/blob/79087affe296749b6d7c3721f553ad2eb60a1542/README.md)
 
-![DeployX 2.0 on Windows with a simulated Galaxy S21+ / Inicio con un Galaxy S21+ simulado](images/deployx-2-home.png)
+[**12 screenshots in English**](GALLERY.md) · [**12 capturas en español**](GALERIA.md)
 
-*Sample device data / Datos de prueba*
+[![A Galaxy S21+ connected over USB, with battery, memory, storage and app shortcuts](images/en-home.png)](https://raw.githubusercontent.com/pavillavic/DeployX/main/images/en-home.png)
+
+*Galaxy S21+ · Sample device data / Datos de prueba*
+
+## Screenshots · Capturas
+
+| **Screen mirroring · Duplicar pantalla**<br>[![Balanced profile with 1080 px, 60 FPS, 8 Mbps and advanced window controls](images/en-mirror.png)](https://raw.githubusercontent.com/pavillavic/DeployX/main/images/en-mirror.png) | **Recording · Grabación**<br>[![Five-minute MP4 recording with device audio and preview enabled](images/en-record.png)](https://raw.githubusercontent.com/pavillavic/DeployX/main/images/en-record.png) |
+| :---: | :---: |
+| **File manager · Gestor de archivos**<br>[![Windows documents on the left and Android downloads on the right with Viaje.mp4 selected](images/en-files.png)](https://raw.githubusercontent.com/pavillavic/DeployX/main/images/en-files.png) | **Installed apps · Aplicaciones instaladas**<br>[![VLC selected in the app list with launch, export and permissions actions](images/en-apps.png)](https://raw.githubusercontent.com/pavillavic/DeployX/main/images/en-apps.png) |
+| **APK installation · Instalación de APK**<br>[![Two APK files in the installation queue and the target tablet on the install button](images/en-apk.png)](https://raw.githubusercontent.com/pavillavic/DeployX/main/images/en-apk.png) | **Settings · Ajustes**<br>[![Language, theme and glass controls with transparency set to 40 percent](images/en-settings.png)](https://raw.githubusercontent.com/pavillavic/DeployX/main/images/en-settings.png) |
+
+[Compare duplicate files](GALLERY.md#exact-duplicates) · [Ver cómo se comparan los duplicados](GALERIA.md#duplicados-exactos)
+
+[**12 screenshots in English**](GALLERY.md) · [**12 capturas en español**](GALERIA.md)
 
 ## English
 
