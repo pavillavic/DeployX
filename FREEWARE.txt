@@ -1,0 +1,14 @@
+DeployX 2.0 · Freeware
+Copyright © 2026 Pablo Villavicencio
+
+You may download, install and use DeployX free of charge.
+DeployX is proprietary software. Its source code is private.
+This permission applies to the compiled application. It does not grant a
+license to the DeployX source code. All other rights are reserved.
+Third-party components remain subject to their respective licenses.
+
+Puedes descargar, instalar y usar DeployX de forma gratuita.
+DeployX es software propietario. Su código fuente es privado.
+Este permiso se aplica a la aplicación compilada. No concede una licencia
+sobre el código fuente de DeployX. Se reservan los demás derechos.
+Los componentes de terceros conservan sus respectivas licencias.
